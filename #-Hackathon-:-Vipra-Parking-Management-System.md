@@ -18,7 +18,7 @@ The cross platform mobile app will be used by parking enforcement patrol. The ap
 
 # Prerequisites/Technologies used to build our project:
 * **Any IDE:** We are using WebStorm which assists us to use most popular frameworks.
-* **Node.js:**Should be included into development environment. Required versions: 8x or 10x.
+* **Node.js:** Should be included into development environment. Required versions: 8x or 10x.
 * **Expressjs :** helps us to rapid development of node based web and mobile applications.
 * **npm:** It’s a registry used to manage dependencies for node.js.
 * **Angular:** Installed Angular CLI globally using npm commands. 
