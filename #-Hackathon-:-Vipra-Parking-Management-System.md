@@ -18,11 +18,11 @@ The cross platform mobile app will be used by parking enforcement patrol. The ap
 
 # Prerequisites/Technologies used to build our project:
 * **Any IDE:** We are using WebStorm which assists us to use most popular frameworks.
-* **Node.js: **Should be included into development environment. Required versions: 8x or 10x.
-* Expressjs : helps us to rapid development of node based web and mobile applications.
-* npm: It’s a registry used to manage dependencies for node.js.
-* Installed Angular CLI globally using npm commands. 
-* Mongo Database.
-* Mobile Vision Api: The recognizer present in this api will determines the actual text in each block and segments it into lines and words in real-time, on device.
-* Android SDK: It is an open source and Linux-based operating system for android mobile applications.
+* **Node.js:**Should be included into development environment. Required versions: 8x or 10x.
+* **Expressjs :** helps us to rapid development of node based web and mobile applications.
+* **npm:** It’s a registry used to manage dependencies for node.js.
+* **Angular:** Installed Angular CLI globally using npm commands. 
+* **Mongo DB:** a NoSQL database system
+* **Mobile Vision Api:** The recognizer present in this api will determines the actual text in each block and segments it into lines and words in real-time, on device.
+* **Android SDK:** It is an open source and Linux-based operating system for android mobile applications.
 
