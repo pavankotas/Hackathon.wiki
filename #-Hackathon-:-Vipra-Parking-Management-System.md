@@ -26,3 +26,17 @@ The cross platform mobile app will be used by parking enforcement patrol. The ap
 * **Mobile Vision Api:** The recognizer present in this api will determines the actual text in each block and segments it into lines and words in real-time, on device.
 * **Android SDK:** It is an open source and Linux-based operating system for android mobile applications.
 
+# Application Screenshots
+
+### Login as a Application Owner or Parking Organization
+
+### Add and View Organization
+
+### Add Parking locations
+
+### Add and View Patrol Users
+
+### Add and View Permits
+
+
+ 
