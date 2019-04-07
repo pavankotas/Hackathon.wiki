@@ -39,5 +39,7 @@ The cross platform mobile app will be used by parking enforcement patrol. The ap
 
 ### Add and View Permits
 
+### LIP Scanning with Mobile
 
+### Permit Validation
  
