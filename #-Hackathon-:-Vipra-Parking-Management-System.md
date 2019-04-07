@@ -25,6 +25,7 @@ The cross platform mobile app will be used by parking enforcement patrol. The ap
 * **Mongo DB:** a NoSQL database system
 * **Mobile Vision Api:** The recognizer present in this api will determines the actual text in each block and segments it into lines and words in real-time, on device.
 * **Android SDK:** It is an open source and Linux-based operating system for android mobile applications.
+* **Deployment:** We deployed our web application at "" and the link is ""
 
 # Application Screenshots
 
