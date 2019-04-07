@@ -1,7 +1,8 @@
+# Introduction: 
 We developed a streaming application for managing permits, users and giving the active permit/unauthorized parking information by reading of license plates.
 
 **Our application is divided into 2 parts**
-1. ### Web based admin application that can be used for:
+### 1. Web based admin application that can be used for:
 * Managing parking organizations
 * Managing users for the organization
 * Managing customers for an organization.
@@ -12,5 +13,16 @@ We developed a streaming application for managing permits, users and giving the 
 * Organizations should have the ability to see real time information on their parking lots through the admin dashboard
 * The admin dashboard should provide snapshot of parking lot utilization during the past week, month, year.
 
-2. ### A cross platform mobile app for:
+### 2. A cross platform mobile app for:
 The cross platform mobile app will be used by parking enforcement patrol. The app will use the phone camera as a license plate scanner. It identifies license plate Number and the Issuing State and merges the information it gets from the LPR with the GPS location of the camera and will provide visual feedback to the user if the vehicle has an active permit to park in the location. It will also record the scan details into the database along with the image for violations.
+
+# Prerequisites/Technologies used to build our project:
+* **Any IDE:** We are using WebStorm which assists us to use most popular frameworks.
+* **Node.js: **Should be included into development environment. Required versions: 8x or 10x.
+* Expressjs : helps us to rapid development of node based web and mobile applications.
+* npm: It’s a registry used to manage dependencies for node.js.
+* Installed Angular CLI globally using npm commands. 
+* Mongo Database.
+* Mobile Vision Api: The recognizer present in this api will determines the actual text in each block and segments it into lines and words in real-time, on device.
+* Android SDK: It is an open source and Linux-based operating system for android mobile applications.
+
