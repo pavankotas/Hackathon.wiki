@@ -52,7 +52,7 @@ The cross platform mobile app will be used by parking enforcement patrol. The ap
 
 ### Add and View Permits
 
-![](https://github.com/pavankotas/Hackathon/blob/master/Screenshots/add_patrol_user.png)
+![](https://github.com/pavankotas/Hackathon/blob/master/Screenshots/create_customer.png)
 
 ### LIP Scanning with Mobile
 
