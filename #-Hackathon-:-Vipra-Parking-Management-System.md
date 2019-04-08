@@ -26,7 +26,11 @@ The cross platform mobile app will be used by parking enforcement patrol. The ap
 * **Mobile Vision Api:** The recognizer present in this api will determines the actual text in each block and segments it into lines and words in real-time, on device.
 * **Google Map Api:** Google Map API is used to add new owned parking lots by drawing rectangle on google map and adding in system. Also, it is used to manage the lots by marking on Map.
 * **Android SDK:** It is an open source and Linux-based operating system for android mobile applications.
-* **Deployment:** We have deployed Node api at AWS and the end point link is "http://ec2-18-223-112-95.us-east-2.compute.amazonaws.com:3000/addLocation/getall"
+* **Deployment:** We have deployed Node api at AWS and the end points are 
+"http://ec2-18-223-112-95.us-east-2.compute.amazonaws.com:3000/addLocation/getall"
+"http://ec2-18-223-112-95.us-east-2.compute.amazonaws.com:3000/user/getallAccounts"
+"http://ec2-18-223-112-95.us-east-2.compute.amazonaws.com:3000/user/getallPatrolUsers"
+"http://ec2-18-223-112-95.us-east-2.compute.amazonaws.com:3000/permit"
 
 # Application Screenshots
 
