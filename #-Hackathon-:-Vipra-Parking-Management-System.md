@@ -40,9 +40,6 @@ The cross platform mobile app will be used by parking enforcement patrol. The ap
 
 ![](https://github.com/pavankotas/Hackathon/blob/master/Screenshots/Login.png)
 
-### Add and View Organization
-
-
 ### Add Parking locations
 
 ![](https://github.com/pavankotas/Hackathon/blob/master/Screenshots/new_location.png)
@@ -59,5 +56,8 @@ The cross platform mobile app will be used by parking enforcement patrol. The ap
 
 ### LIP Scanning with Mobile
 
+![](https://github.com/pavankotas/Hackathon/blob/master/Screenshots/Invalid.jpeg)
+
 ### Permit Validation
  
+![](https://github.com/pavankotas/Hackathon/blob/master/Screenshots/valid%20user.png)
