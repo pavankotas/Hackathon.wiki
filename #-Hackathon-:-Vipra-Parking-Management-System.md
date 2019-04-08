@@ -38,9 +38,16 @@ The cross platform mobile app will be used by parking enforcement patrol. The ap
 
 ### Login as a Application Owner or Parking Organization
 
+![](https://github.com/pavankotas/Hackathon/blob/master/Screenshots/Login.png)
+
 ### Add and View Organization
 
+
 ### Add Parking locations
+
+![](https://github.com/pavankotas/Hackathon/blob/master/Screenshots/new_location.png)
+
+
 
 ### Add and View Patrol Users
 
